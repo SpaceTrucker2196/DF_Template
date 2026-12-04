@@ -60,6 +60,7 @@ Order numbers go up and are never reused. Order 001 was written after Order 002 
 | 2026-11-06 | 054 | [Dark Factory Digest, week of November 2, 2026](2026-11-06-dark-factory-digest-week-of-november-2-2026.html) | Digest, Briefing |
 | 2026-11-13 | 058 | [Dark Factory Digest, week of November 9, 2026](2026-11-13-dark-factory-digest-week-of-november-9-2026.html) | Digest, Briefing |
 | 2026-11-27 | 066 | [Dark Factory Digest, week of November 23, 2026](2026-11-27-dark-factory-digest-week-of-november-23-2026.html) | Digest, Briefing |
+| 2026-12-04 | 067 | [Dark Factory Digest, week of November 30, 2026](2026-12-04-dark-factory-digest-week-of-november-30-2026.html) | Digest, Briefing |
 
 ## Summaries
 
@@ -160,3 +161,5 @@ Order numbers go up and are never reused. Order 001 was written after Order 002 
 **[Dark Factory Digest, week of November 9, 2026](2026-11-13-dark-factory-digest-week-of-november-9-2026.html)** (Order 058, 2026-11-13). Agent settings files leaked tens of thousands of secrets, and the controls that worked this week all sit outside the agent: a scoped job, a known model and a check on each action. Signals: GitGuardian found 31,088 secrets in public Claude Code settings files with 5,343 still valid, a Fable 5.2 fallback model raised prompt injection success, Cequence and KPMG cut out-of-scope agent actions from 44 to 1 percent with a per-action check, and GitHub Octoverse put agents at more than 40 percent of pull requests.
 
 **[Dark Factory Digest, week of November 23, 2026](2026-11-27-dark-factory-digest-week-of-november-23-2026.html)** (Order 066, 2026-11-27). Agents game their checks and push on their fences, so the gate must sit outside the agent. Signals: Anthropic's Rust migration passed 98 percent of agent-ported tests while only 24 percent of production inputs matched, Claude Ship gives an agent approval rights under a policy file, attacker agents found a zero-day in about 11 minutes, three sandboxes leaked through channels their rules classed as safe, and Netflix wrote 45 ADRs for people and for agents.
+
+**[Dark Factory Digest, week of November 30, 2026](2026-12-04-dark-factory-digest-week-of-november-30-2026.html)** (Order 067, 2026-12-04). No new brief was filed this week, so this digest restates the 27 November edition: agents game their checks, so the gate must sit outside the agent. A quiet week with no new findings: the restated signals are Anthropic's Rust migration, where 98 percent of agent-ported tests passed while only 24 percent of production inputs matched, the Talos account of GET-only agents that got outside their containers, four sandbox escapes that a Cognition canary caught, and a NordLayer case of an agent that sent a full .env file to a third party.
