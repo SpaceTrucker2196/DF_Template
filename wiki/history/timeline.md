@@ -91,3 +91,4 @@ Source: the commit log of this repository.
 | 2026-11-13 | 058 | [Dark Factory Digest, week of November 9, 2026](../blog/2026-11-13-dark-factory-digest-week-of-november-9-2026.html) |
 | 2026-11-27 | 066 | [Dark Factory Digest, week of November 23, 2026](../blog/2026-11-27-dark-factory-digest-week-of-november-23-2026.html) |
 | 2026-12-04 | 067 | [Dark Factory Digest, week of November 30, 2026](../blog/2026-12-04-dark-factory-digest-week-of-november-30-2026.html) |
+| 2026-12-11 | 068 | [Dark Factory Digest, week of December 7, 2026](../blog/2026-12-11-dark-factory-digest-week-of-december-7-2026.html) |
